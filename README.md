@@ -45,3 +45,7 @@ KisanLink can help farmers reach more buyers and earn better prices. Consumers m
 
 e-NAM — Online marketplace for agricultural produce.
 SFAC FPO Information — Information about Farmer Producer Organisations.
+
+## Flowchart
+
+<img width="1311" height="737" alt="image" src="https://github.com/user-attachments/assets/c7824ea4-7313-4ca8-81e9-cfece292c10b" />
